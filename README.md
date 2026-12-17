@@ -93,7 +93,6 @@ GitHub Pages: https://nikitatbe-afk.github.io/kr1-html-css-shop/
 - `button` — кнопка;
 - `site-footer` — подвал сайта.
 
-
 ## История выполнения
 
 - Практическая работа 1: создан Git-репозиторий, опубликован проект на GitHub Pages.

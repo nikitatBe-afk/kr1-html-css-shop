@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "title": "Камень «Валера»",
+    "category": "stones",
+    "description": "Серый молчун для медитации и подпирания двери.",
+    "price": 1000,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "isAvailable": true,
+    "image": "images/product1-640.jpg",
+    "story": "Классика жанра: серый, тяжёлый и молчаливый. Отлично слушает и никогда не перебивает. Подходит для медитации и подпирания двери.",
+    "details": "Валера — камень старой закалки. Пережил ледниковый период, динозавров и три переезда. Не просит есть, не лает по ночам и не обижается, если про него забыть. Идеальный питомец для занятых людей.",
+    "specs": {
+      "Порода": "Гранит (по крайней мере, он так говорит)",
+      "Цвет": "Серый с характером",
+      "Вес": "Тяжёлый",
+      "Срок службы": "Около 4,5 млрд лет",
+      "Уход": "Не требуется"
+    }
+  },
+  {
+    "id": 10,
+    "title": "Камень «Глазастик»",
+    "category": "stones",
+    "description": "Смотрит, как вы работаете. Иногда этого достаточно.",
+    "story": "Поставьте его рядом с монитором. Теперь, когда вы в третий раз за час откроете холодильник, об этом будет знать ещё кто-то.",
+    "price": 1250,
+    "discountPercent": 0,
+    "rating": 4.9,
+    "isAvailable": true,
+    "image": "images/product4-640.jpg",
+    "isNew": true
+  },
+  {
+    "id": 2,
+    "title": "Скала «Наполеон»",
+    "category": "rocks",
+    "description": "Многослойная история для рабочего стола.",
+    "price": 1500,
+    "discountPercent": 10,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "images/product2-640.jpg",
+    "story": "Многослойная, как торт, но несъедобная. Каждый слой — пара тысяч лет истории. Поставьте на стол и сразу выглядите мудрее."
+  },
+  {
+    "id": 11,
+    "title": "Агат «Мандарин»",
+    "category": "stones",
+    "description": "Солнечный камень в полоску. Чистить не надо.",
+    "story": "Похож на дольку мандарина, которую забыли на столе пару миллионов лет назад. Пахнет камнем, поднимает настроение круглый год.",
+    "price": 1800,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "images/product5-640.jpg",
+    "isNew": true
+  },
+  {
+    "id": 3,
+    "title": "Камни «Двойняшки»",
+    "category": "sets",
+    "description": "Два неразлучных камня в одном наборе.",
+    "price": 2000,
+    "discountPercent": 15,
+    "rating": 4.9,
+    "isAvailable": true,
+    "image": "images/product3-640.jpg",
+    "story": "Два камня по цене одного: мама и малыш, никогда не расстаются. Тёмная тема для тех, кто включил её даже в реальной жизни."
+  },
+  {
+    "id": 4,
+    "title": "Камень «Валера», мини",
+    "category": "stones",
+    "description": "Компактный вариант для небольшой полки.",
+    "price": 800,
+    "discountPercent": 5,
+    "rating": 4.5,
+    "isAvailable": true,
+    "image": "images/product1-640.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Скала «Наполеон», большой",
+    "category": "rocks",
+    "description": "Увеличенный вариант с выразительными слоями.",
+    "price": 2500,
+    "discountPercent": 0,
+    "rating": 4.6,
+    "isAvailable": false,
+    "image": "images/product2-640.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Камни «Двойняшки», тёмные",
+    "category": "sets",
+    "description": "Набор для любителей тёмных оттенков.",
+    "price": 2300,
+    "discountPercent": 10,
+    "rating": 4.7,
+    "isAvailable": true,
+    "image": "images/product3-640.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Камень «Валера», крупный",
+    "category": "stones",
+    "description": "Солидный вариант для просторной комнаты.",
+    "price": 1400,
+    "discountPercent": 20,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "images/product1-640.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Скала «Наполеон», мини",
+    "category": "rocks",
+    "description": "Небольшой экземпляр с характерным рисунком.",
+    "price": 1200,
+    "discountPercent": 0,
+    "rating": 4.4,
+    "isAvailable": false,
+    "image": "images/product2-640.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Камни «Двойняшки», подарочные",
+    "category": "sets",
+    "description": "Набор декоративных камней для подарка.",
+    "price": 2700,
+    "discountPercent": 10,
+    "rating": 4.9,
+    "isAvailable": true,
+    "image": "images/product3-640.jpg"
+  }
+]
